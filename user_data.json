@@ -1,0 +1,27 @@
+[
+  {
+    "user_id": 1,
+    "metadata": {"name": "Alice Johnson", "country": "USA", "email": "alice@email.com"},
+    "signup_date": "2023-01-10"
+  },
+  {
+    "user_id": 2,
+    "metadata": {"name": "Bruno Silva", "country": "Brazil", "email": "bruno@email.com"},
+    "signup_date": "2023-02-15"
+  },
+  {
+    "user_id": 3,
+    "metadata": {"name": "Carla Gomez", "country": "Mexico", "email": "carla@email.com"},
+    "signup_date": "2023-03-20"
+  },
+  {
+    "user_id": 4,
+    "metadata": {"name": "David Smith", "country": "USA", "email": "david@email.com"},
+    "signup_date": "2023-03-22"
+  },
+  {
+    "user_id": 5,
+    "metadata": {"name": "Elena Rossi", "country": "Italy", "email": "elena@email.com"},
+    "signup_date": "2024-04-05"
+  }
+]

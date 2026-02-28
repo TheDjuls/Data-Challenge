@@ -1,0 +1,11 @@
+transaction_id,user_id,product_category,amount,date
+T1001,1,Electronics,1200.50,2023-05-01
+T1002,2,Home & Garden,85.00,2023-05-03
+T1003,1,Books,45.20,2023/05/10
+T1004,3,Electronics,950.00,2023-06-12
+T1005,5,Fashion,120.00,2023-06-15
+T1006,2,Home & Garden,,2023-06-20
+T1007,4,Books,30.00,2023/07/01
+T1008,3,Fashion,210.50,2023-07-05
+T1009,1,Electronics,300.00,2023-08-10
+T1010,5,Electronics,1500.00,2024-01-12
